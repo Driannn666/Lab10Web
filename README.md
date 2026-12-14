@@ -1,7 +1,11 @@
 # Praktikum 12: Integrasi API dan Web Dinamis
 
 NAMA : TIYO ENDRIYANA
+
+
 KELAS: I251B
+
+\
 MATKUL: PEMROGRAMAN WEB
 
 Lanjutan project Praktikum 10 (PHP OOP modular) dan Praktikum 11 (login dan sesi). Ditambahkan REST API artikel berformat JSON dan halaman yang memakai Fetch API.
